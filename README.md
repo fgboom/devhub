@@ -30,3 +30,7 @@ npm run dev
 面板没有登录验证，可以执行已配置的命令和控制容器。请仅在本机使用，避免对外开放端口。
 
 更多说明见[后端文档](backend/README.md)。
+
+## 许可证
+
+DevHub 采用 [MIT 许可证](LICENSE)。
